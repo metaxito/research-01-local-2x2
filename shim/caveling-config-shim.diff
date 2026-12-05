@@ -1,0 +1,21 @@
+--- a/caveling-2-mini/config.json
++++ b/caveling-2-mini-mlxshim/config.json
+@@ -1,5 +1,4 @@
+ {
+-  "dtype": "bfloat16",
+   "architectures": [
+     "Inkling2LoopForConditionalGeneration"
+   ],
+@@ -118,12 +117,5 @@
+   "quantization_config": {
+     "quant_method": "modelopt",
+     "quant_algo": "NVFP4"
+-  },
+-  "loopcd": {
+-    "mode": "off"
+-  },
+-  "auto_map": {
+-    "AutoModelForImageTextToText": "modeling_caveling_loopcd.CavelingLoopCDForConditionalGeneration",
+-    "AutoModelForCausalLM": "modeling_caveling_loopcd.CavelingLoopCDForCausalLM"
+   }
+ }

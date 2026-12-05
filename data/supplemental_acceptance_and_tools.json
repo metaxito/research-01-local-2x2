@@ -1,0 +1,239 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-12-05T02:07:58Z",
+  "tool_exactness_n7": {
+    "stock_mtplx_mtp_vs_ar": {
+      "n": 7,
+      "thinking_exact": 7,
+      "tool_calls_exact": 7,
+      "both_exact": 7,
+      "tool_diffs": []
+    },
+    "caveling_mtplx_mtp_vs_ar": {
+      "n": 7,
+      "thinking_exact": 7,
+      "tool_calls_exact": 7,
+      "both_exact": 7,
+      "tool_diffs": []
+    },
+    "stock_dspark_dflash2_vs_baseline": {
+      "n": 7,
+      "thinking_exact": 7,
+      "tool_calls_exact": 7,
+      "both_exact": 7,
+      "tool_diffs": []
+    },
+    "caveling_dspark_dflash2_vs_baseline": {
+      "n": 7,
+      "thinking_exact": 7,
+      "tool_calls_exact": 6,
+      "both_exact": 6,
+      "tool_diffs": [
+        {
+          "id": "tool-5",
+          "a": [
+            {
+              "name": "bash",
+              "arguments": {
+                "command": "cd /workspace && git status && git log --oneline -3"
+              }
+            }
+          ],
+          "b": [
+            {
+              "name": "bash",
+              "arguments": {
+                "command": "cd /workspace && git status && git branch --show-current"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "cross_engine_stock_mtplx_ar_vs_dspark_baseline": {
+      "n": 7,
+      "thinking_exact": 7,
+      "tool_calls_exact": 6,
+      "both_exact": 6,
+      "tool_diffs": [
+        {
+          "id": "tool-5",
+          "a": [
+            {
+              "name": "bash",
+              "arguments": {
+                "command": "cd /workspace && git status && git branch --show-current"
+              }
+            }
+          ],
+          "b": [
+            {
+              "name": "bash",
+              "arguments": {
+                "command": "cd /workspace && git status && git log --oneline -5"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "mtplx_accept_histograms": {
+    "stock_mtplx": {
+      "pre_sql": {},
+      "post_sql": {}
+    },
+    "caveling_mtplx": {
+      "pre_sql": {},
+      "post_sql": {}
+    }
+  },
+  "dspark_health_accept": {
+    "stock_dspark_dflash2": {
+      "pre_sql_stats": {
+        "tree": {
+          "setting": "on",
+          "nodes": 0
+        },
+        "mode": "dflash",
+        "max_draft": "6"
+      },
+      "post_sql_stats": {
+        "tree": {
+          "setting": "on",
+          "nodes": 0
+        },
+        "mode": "dflash",
+        "max_draft": "6"
+      }
+    },
+    "caveling_dspark_dflash2": {
+      "pre_sql_stats": {
+        "tree": {
+          "setting": "on",
+          "nodes": 0
+        },
+        "mode": "dflash",
+        "max_draft": "6"
+      },
+      "post_sql_stats": {
+        "tree": {
+          "setting": "on",
+          "nodes": 0
+        },
+        "mode": "dflash",
+        "max_draft": "6"
+      }
+    }
+  },
+  "dspark_cli_accept": {
+    "stock_dspark_dflash2": {
+      "device": "Apple M4 Pro",
+      "mlx": "0.32.5",
+      "target": "thinkingmachines/Inkling-2-Mini",
+      "target_bits": 0,
+      "runs": [
+        {
+          "run": "baseline",
+          "tok_s": 34.4,
+          "decode_tok_s": 35.4,
+          "accept": 1.0,
+          "per_prompt": {
+            "chat": {
+              "tok_s": 34.4,
+              "decode_tok_s": 35.3,
+              "accept": 1.0
+            },
+            "code": {
+              "tok_s": 34.5,
+              "decode_tok_s": 35.5,
+              "accept": 1.0
+            },
+            "math": {
+              "tok_s": 34.3,
+              "decode_tok_s": 35.5,
+              "accept": 1.0
+            }
+          }
+        },
+        {
+          "run": "dflash cap=6 tree",
+          "tok_s": 63.5,
+          "decode_tok_s": 68.0,
+          "accept": 4.28,
+          "per_prompt": {
+            "chat": {
+              "tok_s": 42.0,
+              "decode_tok_s": 43.4,
+              "accept": 2.7
+            },
+            "code": {
+              "tok_s": 73.0,
+              "decode_tok_s": 78.1,
+              "accept": 5.0
+            },
+            "math": {
+              "tok_s": 75.4,
+              "decode_tok_s": 82.4,
+              "accept": 5.13
+            }
+          }
+        }
+      ]
+    },
+    "caveling_dspark_dflash2": {
+      "device": "Apple M4 Pro",
+      "mlx": "0.32.5",
+      "target": "caveman-so/caveling-2-mini (3-key MLX config shim)",
+      "target_bits": 0,
+      "runs": [
+        {
+          "run": "baseline",
+          "tok_s": 34.1,
+          "decode_tok_s": 35.1,
+          "accept": 1.0,
+          "per_prompt": {
+            "chat": {
+              "tok_s": 34.3,
+              "decode_tok_s": 35.2,
+              "accept": 1.0
+            },
+            "code": {
+              "tok_s": 34.5,
+              "decode_tok_s": 35.5,
+              "accept": 1.0
+            },
+            "math": {
+              "tok_s": 33.5,
+              "decode_tok_s": 34.7,
+              "accept": 1.0
+            }
+          }
+        },
+        {
+          "run": "dflash cap=6 tree",
+          "tok_s": 70.7,
+          "decode_tok_s": 75.9,
+          "accept": 4.66,
+          "per_prompt": {
+            "chat": {
+              "tok_s": 51.2,
+              "decode_tok_s": 53.2,
+              "accept": 3.28
+            },
+            "code": {
+              "tok_s": 77.5,
+              "decode_tok_s": 83.1,
+              "accept": 5.13
+            },
+            "math": {
+              "tok_s": 83.3,
+              "decode_tok_s": 91.4,
+              "accept": 5.56
+            }
+          }
+        }
+      ]
+    }
+  }
+}
